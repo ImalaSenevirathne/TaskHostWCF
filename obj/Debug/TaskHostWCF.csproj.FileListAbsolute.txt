@@ -1,0 +1,12 @@
+D:\My Private Projects\TaskHostWCF\bin\Debug\TaskHostWCF.exe.config
+D:\My Private Projects\TaskHostWCF\bin\Debug\TaskHostWCF.exe
+D:\My Private Projects\TaskHostWCF\bin\Debug\TaskHostWCF.pdb
+D:\My Private Projects\TaskHostWCF\bin\Debug\TaskAssignmentServiceWCFTraditional.dll
+D:\My Private Projects\TaskHostWCF\bin\Debug\TaskAssignmentServiceWCFTraditional.pdb
+D:\My Private Projects\TaskHostWCF\bin\Debug\TaskAssignmentServiceWCFTraditional.dll.config
+D:\My Private Projects\TaskHostWCF\obj\Debug\TaskHostWCF.csproj.AssemblyReference.cache
+D:\My Private Projects\TaskHostWCF\obj\Debug\TaskHostWCF.csproj.CoreCompileInputs.cache
+D:\My Private Projects\TaskHostWCF\obj\Debug\TaskHost.DD81E433.Up2Date
+D:\My Private Projects\TaskHostWCF\obj\Debug\TaskHostWCF.exe
+D:\My Private Projects\TaskHostWCF\obj\Debug\TaskHostWCF.pdb
+D:\My Private Projects\TaskHostWCF\obj\Debug\TaskHostWCF.exe.config
